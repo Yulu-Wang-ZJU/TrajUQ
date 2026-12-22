@@ -1,0 +1,31 @@
+{
+  "task": "strategyqa",
+  "model": "Qwen/Qwen2.5-72B-Instruct",
+  "questions": null,
+  "splits": {
+    "<test_fold_id>": {
+      "scorer": [],
+      "fit": [],
+      "tune": []
+    }
+  },
+  "training_seed": null,
+  "seeds": [],
+  "fit_k": null,
+  "label_draws": null,
+  "readout_grid": [],
+  "thresholds": [],
+  "threshold_tie_break": null,
+  "random_restart_probability": null,
+  "random_observation": null,
+  "backend": {
+    "checkpoint": null,
+    "dtype": null,
+    "device_map": null,
+    "generation": null,
+    "marker": null,
+    "add_special_tokens": null,
+    "scorer_seed": null,
+    "scorer_branches": null
+  }
+}

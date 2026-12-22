@@ -1,0 +1,64 @@
+{
+  "model_key": "llama31_70b",
+  "model_family": "llama31",
+  "model_name": "meta-llama/Llama-3.1-70B-Instruct",
+  "hf_model_id": "meta-llama/Llama-3.1-70B-Instruct",
+  "model_revision": "1605565b47bb9346c5515c34102e054115b4f98b",
+  "model_scale": "70b",
+  "expected_num_hidden_layers": 80,
+  "datasets": [
+    "mmlu_pro",
+    "strategyqa",
+    "triviaqa"
+  ],
+  "questions_per_dataset": 180,
+  "split_sizes": {
+    "train": 110,
+    "validation": 35,
+    "test": 35
+  },
+  "prefix_fractions": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9
+  ],
+  "feature_continuations": 20,
+  "label_continuations": 10,
+  "horizons": [
+    8,
+    16,
+    32,
+    64
+  ],
+  "layer_ids": [
+    20,
+    40,
+    60,
+    80
+  ],
+  "temperature": 0.7,
+  "top_p": 0.95,
+  "base_seed": 20260717,
+  "max_new_tokens": {
+    "mmlu_pro": 256,
+    "strategyqa": 192,
+    "triviaqa": 128
+  },
+  "prompt_protocol": "raw_instruction_final_answer_v1",
+  "runtime": {
+    "torch_dtype": "bfloat16",
+    "device_map": "auto",
+    "attn_implementation": "sdpa",
+    "transformers_version": "5.13.0",
+    "torch_version": "2.8.0",
+    "torchvision_version": "0.23.0",
+    "torchaudio_version": "2.8.0",
+    "generation_batch_size": 4,
+    "feature_forward_batch_size": 1,
+    "torch_index_url": "https://download.pytorch.org/whl/cu128"
+  },
+  "top_k": 50,
+  "repetition_penalty": 1.0
+}

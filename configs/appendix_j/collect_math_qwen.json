@@ -1,0 +1,15 @@
+{
+  "model": "Qwen/Qwen3.8-27B",
+  "seed": null,
+  "max_new_tokens": null,
+  "label_draws": null,
+  "backend": {
+    "checkpoint": null,
+    "dtype": null,
+    "device_map": null,
+    "generation": null,
+    "marker": null,
+    "grader": null
+  },
+  "prm": {}
+}

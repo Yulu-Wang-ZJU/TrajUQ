@@ -1,0 +1,54 @@
+{
+  "model_name": "Qwen/Qwen2.5-3B-Instruct",
+  "hf_model_id": "Qwen/Qwen2.5-3B-Instruct",
+  "model_revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "model_scale": "3b",
+  "expected_num_hidden_layers": 36,
+  "datasets": [
+    "mmlu_pro",
+    "strategyqa",
+    "triviaqa"
+  ],
+  "questions_per_dataset": 180,
+  "split_sizes": {
+    "train": 110,
+    "validation": 35,
+    "test": 35
+  },
+  "prefix_fractions": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9
+  ],
+  "feature_continuations": 20,
+  "label_continuations": 10,
+  "horizons": [
+    8,
+    16,
+    32,
+    64
+  ],
+  "layer_ids": [
+    9,
+    18,
+    27,
+    36
+  ],
+  "temperature": 0.7,
+  "top_p": 0.95,
+  "base_seed": 20260717,
+  "max_new_tokens": {
+    "mmlu_pro": 256,
+    "strategyqa": 192,
+    "triviaqa": 128
+  },
+  "runtime": {
+    "torch_dtype": "bfloat16",
+    "device_map": "single",
+    "attn_implementation": "sdpa"
+  },
+  "top_k": 20,
+  "repetition_penalty": 1.05
+}

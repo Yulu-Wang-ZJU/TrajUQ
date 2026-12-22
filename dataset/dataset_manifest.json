@@ -1,0 +1,53 @@
+{
+  "schema_version": "public_dataset_subset_v1",
+  "record_file": "questions.jsonl",
+  "record_count": 540,
+  "task_counts": {
+    "mmlu_pro": 180,
+    "strategyqa": 180,
+    "triviaqa": 180
+  },
+  "fields": [
+    "task",
+    "source",
+    "source_key",
+    "original_id",
+    "source_split",
+    "question_text",
+    "options",
+    "reference_answer",
+    "reference_answers",
+    "question_fold_ids",
+    "source_category"
+  ],
+  "fold_field_definition": "question_fold_ids contains outer_fold and inner_fold_ids, a five-entry list indexed by outer fold. The own outer evaluation fold has entry -1; other entries identify the inner group in that outer-training scope.",
+  "sources": {
+    "mmlu_pro": {
+      "source": "TIGER-AI-Lab/MMLU-Pro",
+      "upstream_url": "https://github.com/TIGER-AI-Lab/MMLU-Pro",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/TIGER-AI-Lab/MMLU-Pro/blob/main/LICENSE"
+    },
+    "strategyqa": {
+      "source": "ChilleD/StrategyQA",
+      "upstream_url": "https://huggingface.co/datasets/ChilleD/StrategyQA",
+      "license": "MIT",
+      "license_url": "https://github.com/eladsegal/strategyqa/blob/main/LICENSE"
+    },
+    "triviaqa": {
+      "source": "mandarjoshi/trivia_qa",
+      "upstream_url": "https://huggingface.co/datasets/mandarjoshi/trivia_qa",
+      "license": "Apache-2.0 (upstream repository statement)",
+      "license_url": "https://github.com/mandarjoshi90/triviaqa/blob/master/LICENSE"
+    }
+  },
+  "selection_basis": "A fixed subset of 180 questions per task, indexed by source_key, with question-level fold assignments.",
+  "included_license_files": [
+    "licenses/MMLU-Pro-Apache-2.0.txt",
+    "licenses/StrategyQA-MIT.txt",
+    "licenses/TriviaQA-Apache-2.0.txt"
+  ],
+  "optional_field_scope": {
+    "source_category": "Present only for MMLU-Pro records."
+  }
+}

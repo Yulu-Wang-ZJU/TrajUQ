@@ -1,0 +1,12 @@
+# Optional dependencies for semantic and SRE-UQ scores.
+# Install a PyTorch build suited to your device before the other dependencies.
+-r requirements.txt
+torch
+transformers
+sentencepiece
+protobuf
+# For SRE-UQ, supply uq_utils_new separately as described in docs/baselines.md.
+statsmodels
+cvxpy
+matplotlib
+tqdm

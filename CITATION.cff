@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use TrajUQ, please cite the paper below."
+title: "TrajUQ"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Yulu
+  - family-names: Zeng
+    given-names: Ziqian
+  - family-names: Tang
+    given-names: Zhifeng
+  - family-names: Chen
+    given-names: Kan
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "TrajUQ: Predicting LLM Reasoning Failure under Limited Observation Budgets"
+  authors:
+    - family-names: Wang
+      given-names: Yulu
+    - family-names: Zeng
+      given-names: Ziqian
+    - family-names: Tang
+      given-names: Zhifeng
+    - family-names: Chen
+      given-names: Kan
+  conference:
+    name: "International Conference on Learning Representations"
+  year: 2027
+  url: "https://openreview.net/forum?id=jxNxRJIv0L"

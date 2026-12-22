@@ -1,0 +1,9 @@
+-r requirements.txt
+# Install a PyTorch build appropriate to the host and GPU.
+torch
+transformers>=4.51
+accelerate
+sentencepiece
+protobuf
+safetensors
+# Gemma 3 may also require a torchvision build matching PyTorch.

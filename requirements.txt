@@ -1,0 +1,5 @@
+numpy>=1.23.5,<3
+pandas>=2.2
+scipy>=1.10
+scikit-learn>=1.7,<1.10
+threadpoolctl>=3.1
