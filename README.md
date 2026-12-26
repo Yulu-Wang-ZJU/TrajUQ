@@ -4,6 +4,8 @@
 
 Yulu Wang · Ziqian Zeng · Zhifeng Tang · Kan Chen
 
+[Video overview](media/TrajUQ.mp4) (59 seconds, English narration and captions) · [Download MP4](https://github.com/Yulu-Wang-ZJU/TrajUQ/raw/refs/heads/main/media/TrajUQ.mp4)
+
 TrajUQ estimates the probability that a model will answer incorrectly when it continues from a given reasoning prefix under a fixed decoding policy. A probe scores short branches sampled from the prefix. TrajUQ combines the mean endpoint score with the distribution of branch scores centered at each observed depth. This lets it distinguish sets of branches that have the same endpoint mean but different patterns of disagreement.
 
 In the paper’s post-hoc budget comparison (§5.3), two-branch TrajUQ used **about 80% fewer observation tokens** per prefix and achieved a lower Brier score than the learned endpoint-mean readout (M) with ten branches. Both readouts used frozen fits and a 64-token observation horizon.
